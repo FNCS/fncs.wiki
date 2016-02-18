@@ -2,11 +2,13 @@
 
 The following packages will need to be downloaded and built, in the order specified.  Of course, you may substitute a different version of any of the following, but these are known to work.
 - [libsodium-1.0.8.zip](https://github.com/jedisct1/libsodium/archive/1.0.8.zip)
-- [zeromq-4.1.4.zip](http://download.zeromq.org/zeromq-4.1.4.zip)
+- [zeromq-4.1.3.zip](http://download.zeromq.org/zeromq-4.1.3.zip)
 - [czmq-3.0.2.zip](https://github.com/zeromq/czmq/archive/v3.0.2.zip)
 - [fncs-2.1.0.zip](https://github.com/FNCS/fncs/archive/v2.1.0.zip)
 
 You should place all files into the same working directory.  Here, we have created a directory "FNCS" in our default user Documents folder.
+
+*Note: zeromq-4.1.4.zip is known to not build properly on windows.  Either use 4.1.3 as recommended above, or download the latest sources from the libzmq github repository.*
 
 [[images/win1.png]]
 
