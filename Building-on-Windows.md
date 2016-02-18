@@ -1,4 +1,4 @@
-# Step 1 - Download all software
+## Step 1 - Download all software
 
 The following packages will need to be downloaded and built, in the order specified.  Of course, you may substitute a different version of any of the following, but these are known to work.
 - [libsodium-1.0.8.zip](https://github.com/jedisct1/libsodium/archive/1.0.8.zip)
@@ -10,7 +10,7 @@ You should place all files into the same working directory.  Here, we have creat
 
 [[images/win1.png]]
 
-# Step 2 - Unzip and strip off version numbers from folders
+## Step 2 - Unzip and strip off version numbers from folders
 
 Unzip all of the archives, so you should have the following.
 
@@ -20,7 +20,7 @@ Due to some hard-coded path names within the Visual Studio solution files we are
 
 [[images/win2b.png]]
 
-# Step 3 - Build each package using Visual Studio 2010, 2012, or 2013
+## Step 3 - Build each package using Visual Studio 2010, 2012, or 2013
 
 We currently support Visual Studio builds for 2010, 2012, and 2013.  If you don't have Visual Studio installed, you must install one of them now to continue.  The following images will be based on Visual Studio 2010, however the steps are universal to any of the Visual Studio options above.
 
@@ -32,4 +32,14 @@ From within Visual Studio, we recommend using the "batch build" in order to buil
 
 [[images/win3b.png]]
 
-As the libraries are built, they are deposited at the top level of the package being built.  Continuing our libsodium example, they will be placed in the folder Documents\FNCS\libsodium\bin.  There will be almost too many choices if you poke around in that folder, from first selecting either Win32 (32-bit) or x64 (64-bit), then either the Debug or Release version, then the compiler version (v100 - Visual Studio 2010, v110 - Visual Studio 2012, v120 - Visual Studio 2013), then whether the libraries are "dynamic", "static", or "ltcg".
+As the libraries are built, they are deposited at the top level of the package being built.  Continuing our libsodium example, they will be placed in the folder Documents\FNCS\libsodium\bin.  There will be almost too many choices if you poke around in that folder, from first selecting either Win32 (32-bit) or x64 (64-bit), then either the Debug or Release version, then the compiler version (v100 - Visual Studio 2010, v110 - Visual Studio 2012, v120 - Visual Studio 2013), then whether the libraries are "dynamic", "static", or "ltcg".  The following image shows one particular case of Documents\FNCS\libsodium\bin\x64\Release\v100\dynamic.
+
+[[images/win3c.png]]
+
+Do the same steps for libzmq, czmq, and fncs.
+
+## Step 4 - What you should see when you're done
+
+When you're finished with building fncs, the corresponding "bin" folder such as Documents\FNCS\fncs\bin\x64\Release\v100\dynamic will contain *all* libraries and dependencies.  Very useful.  This is what you'll be after for setting your PATH appropriately to point to these libraries and dependencies.  Then you'll be able to use the Python bindings, building the MATLAB mex bindings, or run the fncs_broker application.
+
+[[images/win4.png]]
