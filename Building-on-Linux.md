@@ -1,6 +1,6 @@
 ## Step 0 - Make sure you can compile C/C++ sources
 
-We're assuming a standard Linux or OSX environment where you can compile source code from the command line.  If you can run "gcc" and "g++", you should be good to go.
+We're assuming a standard Linux or OS X environment where you can compile source code from the command line.  If you can run "gcc" and "g++", you should be good to go.
 
 #### Special help for ubuntu linux users
 
@@ -13,7 +13,7 @@ Or run the following in your terminal.
 sudo apt-get update
 sudo apt-get install build-essential git
 ```
-#### Special help for OSX users
+#### Special help for OS X users
 
 You will need to install the latest XCode app.  In addition, you will need to install the Command Line Tools package in order to run the gcc compiler from a terminal window.
 
