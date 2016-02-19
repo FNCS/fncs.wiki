@@ -4,6 +4,8 @@
   - [[Building-on-Windows]]
 - Running a Co-Simulation
   - [[Configuration-Files-for-Simulators]]
+    - [ZPL](Configuration-Files-for-Simulators#zpl-formatted-configuration-file)
+    - [YAML](Configuration-Files-for-Simulators#alternative-yaml-formatted-configuration-file)
 - Language Bindings
   - [[MATLAB-mex-bindings]]
   - [[Python-Bindings]]
