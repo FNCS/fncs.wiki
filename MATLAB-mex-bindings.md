@@ -1,6 +1,6 @@
-Although MATLAB can call native Python code, we have made MATLAB bindings to FNCS available via MATLAB's mex capabilities.  See [this mathworks webiste](http://www.mathworks.com/help/matlab/ref/mex.html?s_tid=gn_loc_drop) for more details.
+Although MATLAB can call native Python code, we have made MATLAB bindings to FNCS available via MATLAB's mex capabilities.  See [this Mathworks website](http://www.mathworks.com/help/matlab/ref/mex.html?s_tid=gn_loc_drop) for more details.
 
-All of the mex files are located in the matlab subfolder of the FNCS source distribution.  The process of building the mex interfaces will depend on whether you're running on Windows, OSX, or Linux.
+All of the mex files are located in the Matlab subfolder of the FNCS source distribution.  The process of building the mex interfaces will depend on whether you're running on Windows, OSX, or Linux.
 
 ### Windows instructions
 
