@@ -3,9 +3,11 @@
   - [[Building-on-Linux]]
   - [[Building-on-Windows]]
 - Running a Co-Simulation
-  - [[Configuration-Files-for-Simulators]]
-    - [ZPL](Configuration-Files-for-Simulators#zpl-formatted-configuration-file)
+  - [Config Files](Configuration-Files-for-Simulators)
+    - [ZPL](Configuration-Files-for-Simulators#zpl-formatted-configuration-file), or
     - [YAML](Configuration-Files-for-Simulators#alternative-yaml-formatted-configuration-file)
 - Language Bindings
-  - [[MATLAB-mex-bindings]]
-  - [[Python-Bindings]]
+  - [C++, default, `#include <fncs.hpp>`](cpp-bindings)
+  - [C, `#include <fncs.h>`](c-bindings)
+  - [MATLAB](MATLAB-mex-bindings)
+  - [Python](Python-Bindings)
