@@ -4,9 +4,9 @@ All of the mex files are located in the Matlab subfolder of the FNCS source dist
 
 ### Windows instructions
 
-This assumes you have followed the instructions for [building on windows](Building-on-Windows).
+Since FNCS v2.1.2, we provide a precompiled FNCS library with its dependencies from our https://github.com/FNCS/fncs/releases page.  Expert users can still build their own library following the instructions for [building on windows](Building-on-Windows).  Since most MATLAB installations are 64-bit, we recommend using the 64-bit FNCS library.
 
-First, create a new folder to hold the MEX files and the FNCS libraries together.  Let's create `Documents\FNCS_MEX` in your user document folder.  Assuming you've built FNCS and its dependencies, copy the contents of perhaps `Documents\FNCS\fncs\bin\x64\Release\v100\dynamic` into the new folder.  Then copy the contents of the FNCS source distribution's "matlab" directory to this folder, as well.  Lastly, copy the FNCS C++ header file `Documents\FNCS\fncs\src\fncs.hpp` to this folder, as well.  If you've followed these directions, you should have something that looks like:
+At this point, we assume you have a folder containing the libfncs.dll and its dependencies.  We must put the MEX files into this same directory, including the build_mex.bat batch file.  These files are located in the main FNCS distribution under the "matlab" folder.  Copy every file from FNCS\matlab to the folder containing the FNCS library.  Lastly, copy the FNCS C++ header file `FNCS\fncs\src\fncs.hpp` to this folder, as well.  If you've followed these directions, you should have something that looks like:
 
 [[images/winmex.png]]
 
