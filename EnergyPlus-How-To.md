@@ -10,6 +10,10 @@ cd EnergyPlus
 git checkout fncs-v8.3.0
 ```
 
+### Known Versions
+
+Version 8.3.0 is known to work.  Version 8.3.1 is known to fail.  For some reason it doesn't wait for the "Warming up" phase to complete before starting the co-simulation.
+
 ## Building on Linux
 
 The easiest way to build E+ on Linux is to make sure your PKG_CONFIG_PATH points to appropriate install location for FNCS and its dependencies.  FNCS depends on ZeroMQ and CZMQ.  See [our other wiki page](https://github.com/FNCS/fncs/wiki/Building-on-Linux) for instructions on building FNCS and its dependencies, though try to use the most up-to-date versions of each software package.  For example, if you install all sofwtare to `--prefix=$HOME/local_fncs`, then set your PKG_CONFIG_PATH to `$HOME/local_fncs/lib/pkgconfig`.
