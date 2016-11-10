@@ -11,3 +11,5 @@
   - [C, `#include <fncs.h>`](c-bindings)
   - [MATLAB](MATLAB-mex-bindings)
   - [Python](Python-Bindings)
+- Simulator Specific Notes
+  - [EnergyPlus](EnergyPlus-How-To)
