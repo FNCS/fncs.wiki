@@ -32,4 +32,4 @@ TODO.
 
 ### Linux instructions
 
-TODO.
+Instructions are similar to the Windows instructions, but you will be running "build.sh" instead to build the mex files.  You must first set the FNCS_PREFIX environment variable to point to the same --prefix used when configuring your FNCS installation.  You will end compiling many *.mexa64 objects.
